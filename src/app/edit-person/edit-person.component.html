@@ -1,0 +1,12 @@
+<p>edit-person works!</p>
+<h2>Edit Person</h2>
+
+<div *ngIf="person">
+  <label>Name:</label><br>
+  <input [(ngModel)]="person.name"><br><br>
+
+  <label>Email:</label><br>
+  <input [(ngModel)]="person.email"><br><br>
+
+  <button (click)="update()">Update</button>
+</div>
